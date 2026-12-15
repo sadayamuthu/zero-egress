@@ -13,7 +13,7 @@
   "dependencies": {
     "ncp": "^2.0.0",
     "node-fetch": "^2.6.7",
-    "rimraf": "3.0.2"
+    "rimraf": "6.1.5"
   },
   "devDependencies": {
     "@types/mocha": "^9.1.1",
